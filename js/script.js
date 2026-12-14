@@ -9,13 +9,13 @@
 const CONFIG = {
   whatsapp: {
     // SUBSTITUIR POR: número com código do país + DDD, somente dígitos (ex.: 5541999999999)
-    number: "5531982642476",
+    number: "553182642476",
     // Mensagem que já aparece preenchida no WhatsApp
     message: "Olá! Vim pelo site da DSB Company e gostaria de conversar sobre um projeto.",
   },
   social: {
     // SUBSTITUIR POR: links reais. Enquanto estiver "#", o clique não faz nada.
-    instagram: "#", // ex.: "https://www.instagram.com/seuperfil"
+    instagram: "https://www.instagram.com/dsb_company/", // ex.: "https://www.instagram.com/seuperfil"
     linkedin: "#",  // ex.: "https://www.linkedin.com/company/seuperfil"
   },
 };
